@@ -1,4 +1,5 @@
-New Updated Version 6.9.7
+New Updated Version 6.9.8
 
-Earrings now show prs in Product Items
-AWB email dialog fixes
+Euro invoices: FOB, Freight and Insurance now read correctly
+Brass jewellery descriptions updated
+FedEx currency follows the invoice currency
