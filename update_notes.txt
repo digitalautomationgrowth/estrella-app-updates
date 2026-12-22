@@ -1,5 +1,6 @@
-New Updated Version 6.9.8
+New Updated Version 7.0.0
 
-Euro invoices: FOB, Freight and Insurance now read correctly
-Brass jewellery descriptions updated
-FedEx currency follows the invoice currency
+App name is now EXIMO
+Every export is sent to your Export Dashboard automatically
+Cancel Export option added
+DHL: inbound HS code added to the shipment
