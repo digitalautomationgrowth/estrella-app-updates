@@ -1,1 +1,1 @@
-6.9.8|https://github.com/digitalautomationgrowth/estrella-app-updates/releases/download/v6.9.8/Estrella_Invoice_Processor.exe
+7.0.0|https://github.com/digitalautomationgrowth/estrella-app-updates/releases/download/v7.0.0/EXIMO.exe
